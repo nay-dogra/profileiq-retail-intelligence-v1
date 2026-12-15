@@ -1,0 +1,6 @@
+{
+  "name": "ProfileIQ",
+  "description": "AI-assisted consumer profiling and retail intelligence platform for offline fashion retailers in India.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
